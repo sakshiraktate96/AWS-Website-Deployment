@@ -1,0 +1,49 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #333;
+    text-align: center;
+}
+
+header {
+    background: #232f3e;
+    color: white;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+.about {
+    padding: 60px 20px;
+}
+
+.about h2 {
+    color: #ff9900;
+    margin-bottom: 20px;
+}
+
+.about p {
+    margin: 12px;
+    font-size: 17px;
+}
+
+footer {
+    background: #232f3e;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+}
